@@ -3,17 +3,18 @@
 This repository contains the milestone enclosure exports for the
 [Morse Scout](https://morsescout.com/) project.
 
-## Printable revision
+## Printable revisions
 
-The current printable **Chassis** and **Cover** are marked:
+The current printable parts have these markings:
 
-```text
-V 1.12 2026-OCT-29
-```
+| Part | Marking |
+| --- | --- |
+| Chassis | `V 1.14 2026-NOV-21` |
+| Cover | `V 1.12 2026-OCT-29` |
 
-Check this marking if you already have copies of `chassis.stl` or `cover.stl`.
-If either file has an older version marking, or no version marking, download
-the current STL before printing.
+Check the marking if you already have a copy of `chassis.stl` or `cover.stl`.
+If the file has an older version marking, or no version marking, download the
+current STL before printing.
 
 ## File formats
 
@@ -32,4 +33,6 @@ formats provide separate encoder and potentiometer knobs.
 
 ## License
 
-See [LICENSE](LICENSE) for the terms that apply to these files.
+See the `LICENSE` file in the published enclosure repository for the terms that
+apply to these files. The publisher preserves that repository-owned file; it is
+not copied from this private source tree.
